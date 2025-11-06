@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "description": "Node wibu untuk generate kata-kata anime",
+  "defaults": {
+    "name": "Wibu"
+  },
+  "inputs": ["main"],
+  "outputs": ["main"],
+  "credentials": [],
+  "properties": [
+    {
+      "displayName": "Text",
+      "name": "text",
+      "type": "string",
+      "default": "konnichiwa",
+      "placeholder": "Masukkan kata-kata wibu"
+    }
+  ]
+}
+

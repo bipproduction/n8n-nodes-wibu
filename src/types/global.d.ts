@@ -1,0 +1,4 @@
+interface ErrorOptions {
+  cause?: unknown;
+}
+
